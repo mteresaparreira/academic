@@ -5,9 +5,13 @@ selected:       true
 pub:            '2022 17th ACM/IEEE International Conference on Human-Robot Interaction (HRI)'
 pub_post:       ', pp. 265–274'
 pub_date:       "2022"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  In a two-person language game, a robot that learned where to look encouraged more turns than one of the hand-designed gaze strategies.
+topics:
+  - Robot gaze
+  - Conversational turn-taking
+  - Offline learning
+cover:          /assets/images/covers/learning-gaze.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Sarah Gillet

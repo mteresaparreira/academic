@@ -5,9 +5,13 @@ selected:       true
 pub:            '2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)'
 pub_post:       ', pp. 11443–11450'
 pub_date:       "2023"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  A dataset of webcam reactions shows that bystanders’ expressions can help flag failures in videos of people and robots.
+topics:
+  - Error detection
+  - Bystander reactions
+  - Dataset
+cover:          /assets/images/covers/bad-dataset.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Alexandra Bremers

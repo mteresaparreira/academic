@@ -5,9 +5,13 @@ selected:       true
 pub:            'Companion of the 2023 ACM/IEEE International Conference on Human-Robot Interaction (HRI ''23 Companion), Stockholm, Sweden'
 pub_post:       ', pp. 11–20'
 pub_date:       "2023"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  Both rule-based and learned robot listeners gave more nods or verbal acknowledgments to participants who identified as men.
+topics:
+  - Algorithmic fairness
+  - Gender bias
+  - Robot listening
+cover:          /assets/images/covers/unintended-biases.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

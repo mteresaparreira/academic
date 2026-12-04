@@ -1,0 +1,13 @@
+{% if include.publication.abstract %}
+<p class="mt-0 mb-0 small text-muted">{{ include.publication.abstract }}</p>
+{% endif %}
+{% if include.publication.takeaway %}
+<p class="small mt-2 mb-1 publication-takeaway">{{ include.publication.takeaway | escape }}</p>
+{% endif %}
+{% if include.publication.topics and include.publication.topics.size > 0 %}
+<ul class="list-inline mb-1" aria-label="Research topics">
+    {% for topic in include.publication.topics %}
+    <li class="list-inline-item badge badge-pill badge-light border font-weight-normal text-dark mr-1 mb-1">{{ topic | escape }}</li>
+    {% endfor %}
+</ul>
+{% endif %}

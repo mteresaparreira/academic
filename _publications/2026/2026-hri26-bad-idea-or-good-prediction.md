@@ -5,9 +5,13 @@ selected:       true
 pub:            'Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (HRI ''26), Edinburgh'
 pub_post:       ', pp. 933–937'
 pub_date:       "2026"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  The best vision-language model outperformed the average participant at predicting video outcomes, but the models struggled to make predictions from viewers’ facial reactions alone.
+topics:
+  - Anticipation
+  - Vision-language models
+  - Human–AI comparison
+cover:          /assets/images/covers/human-vlm-prediction.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

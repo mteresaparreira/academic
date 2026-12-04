@@ -10,7 +10,12 @@
             <div class="media-body">
                 {% for item in year.items %}
                 <div class="my-1 d-flex">
-                    <div>{{ item.title }}</div>
+                    <div>
+                        {{ item.title }}
+                        {% if item.poster %}
+                        <a href="{{ item.poster | relative_url }}">View poster (PDF)</a>
+                        {% endif %}
+                    </div>
                     <div class="ml-auto mt-auto text-muted no-break"><i>{{ item.date | date: "%b" }}</i></div>
                 </div>
                 {% endfor %}

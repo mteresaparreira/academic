@@ -5,9 +5,13 @@ selected:       true
 pub:            'Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems'
 pub_post:       ', pp. 1–17'
 pub_date:       "2025"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  How many pedestrians are present and how they move accounted for more than a quarter of the score for how easily wheeled robots can navigate city streets.
+topics:
+  - Urban robotics
+  - Robot navigation
+  - Field trials
+cover:          /assets/images/covers/robotability.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Matthew Franchi

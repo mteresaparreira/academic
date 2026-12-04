@@ -5,9 +5,13 @@ selected:       true
 pub:            'Proceedings of the 28th International Conference on Multimodal Interaction (ICMI ''26), Napoli, Italy'
 pub_post:       ', pp. 1381–1385'
 pub_date:       "2026"
-# abstract:     >-
-#   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+takeaway:       >-
+  Three teams beat the challenge baselines using video of bystanders to detect errors or predict how an action would end.
+topics:
+  - Error detection
+  - Anticipation
+  - Multimodal benchmark
+cover:          /assets/images/covers/err-hri-3.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira
