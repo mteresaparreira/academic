@@ -6,7 +6,7 @@ pub:            'arXiv preprint arXiv:2606.14054'
 pub_date:       "2026"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2026-arxiv26-visible-adoption-untracked-contribution.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

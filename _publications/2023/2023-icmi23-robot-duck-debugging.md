@@ -7,7 +7,7 @@ pub_post:       ', pp. 527–536'
 pub_date:       "2023"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2023-icmi23-robot-duck-debugging.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

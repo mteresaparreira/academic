@@ -7,7 +7,7 @@ pub_post:       ', pp. 976–980'
 pub_date:       "2022"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2022-hri22-gaze-design-implications.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

@@ -7,7 +7,7 @@ pub_post:       ', pp. 696–702'
 pub_date:       "2024"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2024-roman24-hri-wasnt-built-in-a-day.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Micol Spitale

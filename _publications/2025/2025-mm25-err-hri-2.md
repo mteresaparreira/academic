@@ -7,7 +7,7 @@ pub_post:       ', pp. 14130–14135'
 pub_date:       "2025"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2025-mm25-err-hri-2.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Shiye Cao

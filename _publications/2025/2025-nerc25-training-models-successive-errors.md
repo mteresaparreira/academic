@@ -6,7 +6,7 @@ pub:            'Northeast Robotics Colloquium (NERC ''25)'
 pub_date:       "2025"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2025-nerc25-training-models-successive-errors.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Shannon Liu

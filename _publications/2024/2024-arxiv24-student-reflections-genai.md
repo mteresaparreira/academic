@@ -7,7 +7,7 @@ pub_post:       ' (Workshop paper)'
 pub_date:       "2024"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2024-arxiv24-student-reflections-genai.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Hauke Sandhaus

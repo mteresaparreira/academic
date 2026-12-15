@@ -7,7 +7,7 @@ pub_post:       ', pp. 1458–1462'
 pub_date:       "2025"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2025-hri25-im-done.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Shannon Liu

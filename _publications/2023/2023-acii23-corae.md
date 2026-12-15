@@ -6,7 +6,7 @@ pub:            '2023 11th International Conference on Affective Computing and I
 pub_date:       "2023"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2023-acii23-corae.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Michael J. Sack

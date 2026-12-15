@@ -7,7 +7,7 @@ pub_post:       ', 78(6), pp. 277–283'
 pub_date:       "2021"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2021-cytoskeleton21-stiffened-nucleus.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Maria Teresa Parreira

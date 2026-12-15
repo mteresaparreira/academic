@@ -7,7 +7,7 @@ pub_post:       ' (Position paper)'
 pub_date:       "2023"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2023-hri23ws-bystander-facial-responses.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Alexandra Bremers

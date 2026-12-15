@@ -6,7 +6,7 @@ pub:            'ACM Transactions on Human-Robot Interaction (THRI)'
 pub_date:       "2026"
 # abstract:     >-
 #   One or two sentences shown under the title.
-# cover:        /assets/images/covers/<image>.jpg
+cover:          /assets/images/covers/2026-thri26-children-robots-reproducibility.webp
 # pub_last:     ' <span class="badge badge-pill badge-publication badge-success">Best Paper</span>'
 authors:
   - Rebecca Stower
